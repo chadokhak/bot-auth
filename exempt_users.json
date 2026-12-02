@@ -2,7 +2,8 @@
   "exempt_hashes": [
     "bdc27c3f687dd848b32fd0269c95b0c9e93632494c97493fbc2402cc2452e796",
     "03bcd18720caada5819094001159afba96265aa05fb7591a433941f161ba6b47",
-    "dcee123106f56420df06071c5e80377bdeb37ba5cf53b9eb8c0a4a20ca917230"
+    "dcee123106f56420df06071c5e80377bdeb37ba5cf53b9eb8c0a4a20ca917230",
+    "5a07f17434051ff3f71b061eab1205ee949b8a16f9c90eec4032e1482efd3166"
   ],
   "meta": {
     "bdc27c3f687dd848b32fd0269c95b0c9e93632494c97493fbc2402cc2452e796": {
@@ -16,6 +17,10 @@
     "dcee123106f56420df06071c5e80377bdeb37ba5cf53b9eb8c0a4a20ca917230": {
       "note": "내 게아오",
       "date": "2026-10-31"
+    },
+    "5a07f17434051ff3f71b061eab1205ee949b8a16f9c90eec4032e1482efd3166": {
+      "note": "성균이형",
+      "date": "2026-12-02"
     }
   },
   "admin_hashes": [
